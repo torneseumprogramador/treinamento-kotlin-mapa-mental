@@ -77,6 +77,7 @@ mindmap
 - [[Interfaces]]
 - [[Data Classes]]
 - Exercícios em `Codigos/orientacao_objetos/exercicios/` (4 enunciados `.md`)
+- Exercícios de Herança em `Codigos/orientacao_objetos/heranca/Exercicios/` (4 enunciados `.md`)
 
 ## 06 — Null Safety
 
