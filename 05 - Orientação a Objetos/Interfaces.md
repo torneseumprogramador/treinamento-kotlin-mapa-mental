@@ -34,6 +34,25 @@ interface Logger {
 }
 ```
 
+A função abaixo recebe a **interface** como tipo. Dentro dela, `log` é a função padrão — a menos que a classe tenha feito `override`.
+
+```kotlin
+class LoggerSimples : Logger          // fica com o log padrão
+
+class ConsoleLogger : Logger {
+    override fun log(msg: String) = println("Console: $msg")
+}
+
+fun registrar(logger: Logger, msg: String) {
+    logger.log(msg)
+}
+
+fun main() {
+    registrar(LoggerSimples(), "pedido criado")   // pedido criado
+    registrar(ConsoleLogger(), "pedido pago")     // Console: pedido pago
+}
+```
+
 ## Propriedades em interface
 
 ```kotlin
@@ -84,7 +103,17 @@ class C : A, B {
 - Só contrato / comportamento? → `interface`
 - Várias capacidades? → várias `interface`s
 
+## Exercícios
+
+Enunciados em `Codigos/orientacao_objetos/interface/exercicios/`:
+
+1. Acesso ao sistema — contrato + `override`
+2. Registro de eventos — método com corpo padrão
+3. Animais do parque — propriedade na interface + várias interfaces
+4. Aviso urgente — conflito de método padrão e interface vs `abstract class`
+
 ## Relacionados
 
 - [[Herança]]
 - [[Data Classes]]
+ 
