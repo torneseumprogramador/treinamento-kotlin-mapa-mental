@@ -110,3 +110,12 @@ Em Kotlin:
 ```kotlin
 println(user?.name?.length ?: 0)
 ```
+
+## Exercícios
+
+Enunciados em `Codigos/null-safety/exercicios/` (um `.md` cada):
+
+1. Perfil com apelido — `String?`, `?.`, `?:`
+2. Complemento da entrega — smart cast e cópia local de `var`
+3. Aviso só com contato — `?.let`
+4. Cupom do pedido — `requireNotNull`, `checkNotNull`, `!!`

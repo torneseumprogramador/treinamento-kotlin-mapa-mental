@@ -116,5 +116,5 @@ Collections
 
 ## Próximos
 
-- [[Lambda e Higher-Order]]
-- [[Extension Functions]]
+- [[Tratamento de Erros]]
+- [[Loja da esquina]]

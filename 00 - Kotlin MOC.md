@@ -37,6 +37,10 @@ mindmap
       Null Safety
     Collections
       Collections
+    Tratamento de Erros
+      Tratamento de Erros
+    Exercício Prático
+      Loja da esquina
     Avançado
       Extension Functions
       Coroutines
@@ -82,12 +86,22 @@ mindmap
 ## 06 — Null Safety
 
 - [[Null Safety]]
+- Exercícios em `Codigos/null-safety/exercicios/` (4 enunciados `.md`)
 
 ## 07 — Collections
 
 - [[Collections]]
 
-## 08 — Avançado
+## 08 — Tratamento de Erros
+
+- [[Tratamento de Erros]]
+
+## 09 — Exercício prático
+
+- [[Loja da esquina]] — sistema de console usando os temas 01 a 08
+- Código em `Codigos/sistema-loja/`
+
+## 10 — Avançado
 
 - [[Extension Functions]]
 - [[Coroutines]]
@@ -103,5 +117,5 @@ mindmap
 ## Ordem sugerida de estudo
 
 ```
-Fundamentos → Sintaxe → Controle de Fluxo → Funções → OOP → Null Safety → Collections → Avançado
+Fundamentos → Sintaxe → Controle de Fluxo → Funções → OOP → Null Safety → Collections → Tratamento de Erros → Exercício prático → Avançado
 ```
