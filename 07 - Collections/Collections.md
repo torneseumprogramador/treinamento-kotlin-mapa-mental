@@ -10,11 +10,11 @@ tags:
 
 ## Tipos principais
 
-| Tipo | Ordenada? | Duplicatas? | Acesso |
-|------|-----------|-------------|--------|
-| `List` | Sim | Sim | Por índice |
-| `Set` | Não (exceto Linked) | Não | Por valor |
-| `Map` | Não (exceto Linked) | Chaves únicas | Por chave |
+| Tipo   | Ordenada?           | Duplicatas?   | Acesso     |
+| ------ | ------------------- | ------------- | ---------- |
+| `List` | Sim                 | Sim           | Por índice |
+| `Set`  | Não (exceto Linked) | Não           | Por valor  |
+| `Map`  | Não (exceto Linked) | Chaves únicas | Por chave  |
 
 ## Mutável vs imutável
 
@@ -26,11 +26,11 @@ mutavel.add(4)
 // imutavel.add(4) // erro
 ```
 
-| Imutável (read-only) | Mutável |
-|----------------------|---------|
-| `listOf` | `mutableListOf` |
-| `setOf` | `mutableSetOf` |
-| `mapOf` | `mutableMapOf` |
+| Imutável (read-only) | Mutável         |
+| -------------------- | --------------- |
+| `listOf`             | `mutableListOf` |
+| `setOf`              | `mutableSetOf`  |
+| `mapOf`              | `mutableMapOf`  |
 
 ## List
 
