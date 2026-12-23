@@ -131,11 +131,11 @@ class Loja {
 
 Exemplos carregados antes do menu. O próximo id depois deles é `4`.
 
-| id | nome | categoria | preço | estoque |
-|----|------|-----------|-------|---------|
-| 1 | Arroz | ALIMENTO | 25.0 | 10 |
-| 2 | Sabão | LIMPEZA | 8.0 | 2 |
-| 3 | Café | ALIMENTO | 18.0 | 0 |
+| id  | nome  | categoria | preço | estoque |
+| --- | ----- | --------- | ----- | ------- |
+| 1   | Arroz | ALIMENTO  | 25.0  | 10      |
+| 2   | Sabão | LIMPEZA   | 8.0   | 2       |
+| 3   | Café  | ALIMENTO  | 18.0  | 0       |
 
 `cadastrar`:
 
